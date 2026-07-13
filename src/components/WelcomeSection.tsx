@@ -103,7 +103,7 @@ export const WelcomeSection = () => {
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-300">Datang.</span>
           </h1>
           <h2 className="text-2xl md:text-4xl lg:text-5xl font-light text-white/70 tracking-tight max-w-2xl">
-            Generasi Masa Depan <br className="hidden md:block" />
+            Generasi Masa Depan, <br className="hidden md:block" />
             Peserta Didik Baru.
           </h2>
         </motion.div>

@@ -47,7 +47,7 @@ export const StaffSection = () => {
             Dedikasi Tanpa Batas.
           </h3>
           <p className="text-white/50 text-lg font-light max-w-2xl">
-            Tenaga pendidik profesional kami berkomitmen untuk membentuk masa depan peserta didik dengan integritas dan keahlian tinggi.
+            Guru-guru kami siap mendampingi peserta didik dalam belajar, berkembang, dan meraih cita-cita terbaiknya.
           </p>
         </motion.div>
 
