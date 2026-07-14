@@ -255,4 +255,15 @@ export const teachers: Teacher[] = [
     motto: 'Masa depan dibangun dari rasa ingin tahu yang tidak pernah padam. ',
     image: '/images/oyi.png'
   },
+  {
+    id: 'r17',
+    type: 'reguler',
+    name: 'Tri Agung Permana Putra',
+    degree: '',
+    position: 'Guru',
+    subject: 'Matematika',
+    address: 'Dramaga Kp.Manggis Rt 02 Rw 04, Desa Dramaga, Kec. Dramaga, Kab. Bogor ',
+    motto: 'Kehidupan itu seperti buku. Setiap lembar tidak selalu tentang kebahagiaan, terdapat beberapa ujian yang perlu dilewati. Doa yang diucapkan diantaranya dapat memperindah kisah hidupmu.  ',
+    image: '/images/tri.jpg'
+  },
 ];
